@@ -55,7 +55,7 @@ As conversas iniciais são fictícias e servem só para demonstrar a interface. 
 
 ## Como executar
 
-É preciso ter o Node.js 20 ou superior.
+É preciso ter o Node.js 22.
 
 ```bash
 git clone https://github.com/Godoy94/whatsClone.git
