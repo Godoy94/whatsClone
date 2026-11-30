@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-wa-teal: #00a884;
+  --color-wa-teal-dark: #008069;
+  --color-wa-canvas: #d1d7db;
+  --color-wa-header: #f0f2f5;
+  --color-wa-ink: #111b21;
+  --color-wa-muted: #54656f;
+  --color-wa-border: #e9edef;
+  --color-wa-outgoing: #d9fdd3;
+  --color-wa-hover: #f5f6f6;
+  --color-wa-active: #f0f2f5;
+  --color-wa-chat: #efeae2;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-wa-canvas);
+  color: var(--color-wa-ink);
+  font-family: var(--font-sans), "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+mark {
+  color: inherit;
+  background: #fff3a3;
+}
+
+dialog {
+  margin: auto;
+  max-width: calc(100vw - 2rem);
+  color: inherit;
+  border: 0;
+  padding: 0;
+  background: #fff;
+}
+
+dialog::backdrop {
+  background: rgb(11 20 26 / 0.45);
+}
+
+.chat-wallpaper {
+  background-color: var(--color-wa-chat);
+  background-image: radial-gradient(rgb(17 27 33 / 0.06) 0.7px, transparent 0.7px);
+  background-size: 16px 16px;
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #c5c7c9 transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
